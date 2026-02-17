@@ -1,0 +1,10 @@
+## This file must NOT be checked into version control.
+## Copy this file to local.properties and update the paths.
+
+# Flutter SDK location
+# Update this path to your Flutter SDK installation
+flutter.sdk=/path/to/flutter
+
+# Optional: Override version code and name
+# flutter.versionCode=1
+# flutter.versionName=1.0.0
